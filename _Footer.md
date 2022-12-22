@@ -13,7 +13,8 @@ Keypad systems are one of the best ways to go keyless and safeguard a property. 
 
 ### There are many benefits to choosing this type of keyless lock over conventional locking mechanisms.
 
-1. ## Convenience of a Keyless System
+
+1.## Convenience of a Keyless System
 The biggest advantage is convenience. It eliminates the necessity of keys. There’s no need to carry them around, keep track of copies and spares, or change locks when a key is stolen or misplaced. Children, guests and service providers can be given their own code or a temporary code, rather than a key.
 
 2.## Higher Security
